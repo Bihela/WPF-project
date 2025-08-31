@@ -1,0 +1,6 @@
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBInterface\bin\Debug\DBInterface.dll
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBInterface\bin\Debug\DBInterface.pdb
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBInterface\obj\Debug\DBInterface.csproj.AssemblyReference.cache
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBInterface\obj\Debug\DBInterface.csproj.CoreCompileInputs.cache
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBInterface\obj\Debug\DBInterface.dll
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBInterface\obj\Debug\DBInterface.pdb

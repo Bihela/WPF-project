@@ -1,0 +1,383 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{30F39E86-1C7F-4188-AA09-339919FCE22F}|DBBusiness\\DBBusiness.csproj|c:\\users\\home\\documents\\curtin\\ds\\worksheet 4\u00265\\dbbusiness\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F39E86-1C7F-4188-AA09-339919FCE22F}|DBBusiness\\DBBusiness.csproj|solutionrelative:dbbusiness\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F39E86-1C7F-4188-AA09-339919FCE22F}|DBBusiness\\DBBusiness.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbbusiness\\indexoutofrangefault.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F39E86-1C7F-4188-AA09-339919FCE22F}|DBBusiness\\DBBusiness.csproj|solutionrelative:dbbusiness\\indexoutofrangefault.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F39E86-1C7F-4188-AA09-339919FCE22F}|DBBusiness\\DBBusiness.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbbusiness\\businessserverinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F39E86-1C7F-4188-AA09-339919FCE22F}|DBBusiness\\DBBusiness.csproj|solutionrelative:dbbusiness\\businessserverinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F39E86-1C7F-4188-AA09-339919FCE22F}|DBBusiness\\DBBusiness.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbbusiness\\businessserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{30F39E86-1C7F-4188-AA09-339919FCE22F}|DBBusiness\\DBBusiness.csproj|solutionrelative:dbbusiness\\businessserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{028E6648-8D70-44FE-AFFD-4C715B650FD2}|DBServer\\DBServer.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{028E6648-8D70-44FE-AFFD-4C715B650FD2}|DBServer\\DBServer.csproj|solutionrelative:dbserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{028E6648-8D70-44FE-AFFD-4C715B650FD2}|DBServer\\DBServer.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbserver\\dataserverinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{028E6648-8D70-44FE-AFFD-4C715B650FD2}|DBServer\\DBServer.csproj|solutionrelative:dbserver\\dataserverinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{028E6648-8D70-44FE-AFFD-4C715B650FD2}|DBServer\\DBServer.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbserver\\dataserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{028E6648-8D70-44FE-AFFD-4C715B650FD2}|DBServer\\DBServer.csproj|solutionrelative:dbserver\\dataserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCE49B3F-9248-4970-B224-0855E84898FB}|DBLib\\DBLib.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dblib\\datastruct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCE49B3F-9248-4970-B224-0855E84898FB}|DBLib\\DBLib.csproj|solutionrelative:dblib\\datastruct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCE49B3F-9248-4970-B224-0855E84898FB}|DBLib\\DBLib.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dblib\\datagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCE49B3F-9248-4970-B224-0855E84898FB}|DBLib\\DBLib.csproj|solutionrelative:dblib\\datagen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCE49B3F-9248-4970-B224-0855E84898FB}|DBLib\\DBLib.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dblib\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCE49B3F-9248-4970-B224-0855E84898FB}|DBLib\\DBLib.csproj|solutionrelative:dblib\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FCE49B3F-9248-4970-B224-0855E84898FB}|DBLib\\DBLib.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dblib\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FCE49B3F-9248-4970-B224-0855E84898FB}|DBLib\\DBLib.csproj|solutionrelative:dblib\\properties\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CBF6585-1AF6-4DA4-A464-5A6F542C4E81}|DBClientAsync\\DBClientAsync.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbclientasync\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CBF6585-1AF6-4DA4-A464-5A6F542C4E81}|DBClientAsync\\DBClientAsync.csproj|solutionrelative:dbclientasync\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CBF6585-1AF6-4DA4-A464-5A6F542C4E81}|DBClientAsync\\DBClientAsync.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbclientasync\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3CBF6585-1AF6-4DA4-A464-5A6F542C4E81}|DBClientAsync\\DBClientAsync.csproj|solutionrelative:dbclientasync\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CBF6585-1AF6-4DA4-A464-5A6F542C4E81}|DBClientAsync\\DBClientAsync.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbclientasync\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CBF6585-1AF6-4DA4-A464-5A6F542C4E81}|DBClientAsync\\DBClientAsync.csproj|solutionrelative:dbclientasync\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CBF6585-1AF6-4DA4-A464-5A6F542C4E81}|DBClientAsync\\DBClientAsync.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbclientasync\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3CBF6585-1AF6-4DA4-A464-5A6F542C4E81}|DBClientAsync\\DBClientAsync.csproj|solutionrelative:dbclientasync\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCF10BB9-95B8-4078-A53C-85D60A58ACD8}|DBClient\\DBClient.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbclient\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCF10BB9-95B8-4078-A53C-85D60A58ACD8}|DBClient\\DBClient.csproj|solutionrelative:dbclient\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCF10BB9-95B8-4078-A53C-85D60A58ACD8}|DBClient\\DBClient.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbclient\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCF10BB9-95B8-4078-A53C-85D60A58ACD8}|DBClient\\DBClient.csproj|solutionrelative:dbclient\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCF10BB9-95B8-4078-A53C-85D60A58ACD8}|DBClient\\DBClient.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbclient\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCF10BB9-95B8-4078-A53C-85D60A58ACD8}|DBClient\\DBClient.csproj|solutionrelative:dbclient\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{30F39E86-1C7F-4188-AA09-339919FCE22F}|DBBusiness\\DBBusiness.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbbusiness\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{30F39E86-1C7F-4188-AA09-339919FCE22F}|DBBusiness\\DBBusiness.csproj|solutionrelative:dbbusiness\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCF10BB9-95B8-4078-A53C-85D60A58ACD8}|DBClient\\DBClient.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbclient\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CCF10BB9-95B8-4078-A53C-85D60A58ACD8}|DBClient\\DBClient.csproj|solutionrelative:dbclient\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{028E6648-8D70-44FE-AFFD-4C715B650FD2}|DBServer\\DBServer.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbserver\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{028E6648-8D70-44FE-AFFD-4C715B650FD2}|DBServer\\DBServer.csproj|solutionrelative:dbserver\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|DBBusiness||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCF10BB9-95B8-4078-A53C-85D60A58ACD8}|DBClient\\DBClient.csproj|C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\dbclient\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCF10BB9-95B8-4078-A53C-85D60A58ACD8}|DBClient\\DBClient.csproj|solutionrelative:dbclient\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DataServerInterface.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBServer\\DataServerInterface.cs",
+              "RelativeDocumentMoniker": "DBServer\\DataServerInterface.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBServer\\DataServerInterface.cs",
+              "RelativeToolTip": "DBServer\\DataServerInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T06:07:46.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBServer\\Program.cs",
+              "RelativeDocumentMoniker": "DBServer\\Program.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBServer\\Program.cs",
+              "RelativeToolTip": "DBServer\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T04:54:45.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BusinessServer.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBBusiness\\BusinessServer.cs",
+              "RelativeDocumentMoniker": "DBBusiness\\BusinessServer.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBBusiness\\BusinessServer.cs",
+              "RelativeToolTip": "DBBusiness\\BusinessServer.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAcwFcAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T08:08:52.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BusinessServerInterface.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBBusiness\\BusinessServerInterface.cs",
+              "RelativeDocumentMoniker": "DBBusiness\\BusinessServerInterface.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBBusiness\\BusinessServerInterface.cs",
+              "RelativeToolTip": "DBBusiness\\BusinessServerInterface.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T08:07:59.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IndexOutOfRangeFault.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBBusiness\\IndexOutOfRangeFault.cs",
+              "RelativeDocumentMoniker": "DBBusiness\\IndexOutOfRangeFault.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBBusiness\\IndexOutOfRangeFault.cs",
+              "RelativeToolTip": "DBBusiness\\IndexOutOfRangeFault.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T07:06:39.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBBusiness\\Program.cs",
+              "RelativeDocumentMoniker": "DBBusiness\\Program.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBBusiness\\Program.cs",
+              "RelativeToolTip": "DBBusiness\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T08:07:35.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DataServer.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBServer\\DataServer.cs",
+              "RelativeDocumentMoniker": "DBServer\\DataServer.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBServer\\DataServer.cs",
+              "RelativeToolTip": "DBServer\\DataServer.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T05:00:43.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DataStruct.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBLib\\DataStruct.cs",
+              "RelativeDocumentMoniker": "DBLib\\DataStruct.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBLib\\DataStruct.cs",
+              "RelativeToolTip": "DBLib\\DataStruct.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T05:00:34.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DataGen.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBLib\\DataGen.cs",
+              "RelativeDocumentMoniker": "DBLib\\DataGen.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBLib\\DataGen.cs",
+              "RelativeToolTip": "DBLib\\DataGen.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAmwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T05:00:26.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Database.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBLib\\Database.cs",
+              "RelativeDocumentMoniker": "DBLib\\Database.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBLib\\Database.cs",
+              "RelativeToolTip": "DBLib\\Database.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T05:00:18.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBLib\\Properties\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "DBLib\\Properties\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBLib\\Properties\\AssemblyInfo.cs",
+              "RelativeToolTip": "DBLib\\Properties\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:26:58.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClientAsync\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DBClientAsync\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClientAsync\\MainWindow.xaml",
+              "RelativeToolTip": "DBClientAsync\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-25T15:06:06.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClientAsync\\App.xaml.cs",
+              "RelativeDocumentMoniker": "DBClientAsync\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClientAsync\\App.xaml.cs",
+              "RelativeToolTip": "DBClientAsync\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T17:42:01.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClientAsync\\App.xaml",
+              "RelativeDocumentMoniker": "DBClientAsync\\App.xaml",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClientAsync\\App.xaml",
+              "RelativeToolTip": "DBClientAsync\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-26T17:42:15.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClient\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DBClient\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClient\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DBClient\\MainWindow.xaml.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAAAEwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T05:04:57.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClient\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DBClient\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClient\\MainWindow.xaml",
+              "RelativeToolTip": "DBClient\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-23T04:58:58.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClientAsync\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DBClientAsync\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClientAsync\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DBClientAsync\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACoBAAAAAAAAAAAAAJ0AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T15:06:06.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClient\\App.xaml.cs",
+              "RelativeDocumentMoniker": "DBClient\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClient\\App.xaml.cs",
+              "RelativeToolTip": "DBClient\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T14:22:13.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DBBusiness",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBBusiness\\DBBusiness.csproj",
+              "RelativeDocumentMoniker": "DBBusiness\\DBBusiness.csproj",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBBusiness\\DBBusiness.csproj",
+              "RelativeToolTip": "DBBusiness\\DBBusiness.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-25T13:50:25.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBBusiness\\App.config",
+              "RelativeDocumentMoniker": "DBBusiness\\App.config",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBBusiness\\App.config",
+              "RelativeToolTip": "DBBusiness\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-23T08:09:25.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClient\\App.xaml",
+              "RelativeDocumentMoniker": "DBClient\\App.xaml",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClient\\App.xaml",
+              "RelativeToolTip": "DBClient\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-08-23T04:59:29.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBServer\\App.config",
+              "RelativeDocumentMoniker": "DBServer\\App.config",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBServer\\App.config",
+              "RelativeToolTip": "DBServer\\App.config",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwBkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-23T08:42:05.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClient\\App.config",
+              "RelativeDocumentMoniker": "DBClient\\App.config",
+              "ToolTip": "C:\\Users\\Home\\Documents\\Curtin\\DS\\worksheet 4\u00265\\DBClient\\App.config",
+              "RelativeToolTip": "DBClient\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwBYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-08-23T08:42:10.834Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

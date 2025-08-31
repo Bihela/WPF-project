@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "DBServer\\DBServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "DBBusiness\\DBBusiness.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "DBClientAsync\\DBClientAsync.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

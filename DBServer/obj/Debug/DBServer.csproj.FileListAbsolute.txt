@@ -1,0 +1,11 @@
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBServer\bin\Debug\DBServer.exe.config
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBServer\bin\Debug\DBServer.exe
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBServer\bin\Debug\DBServer.pdb
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBServer\bin\Debug\DBLib.dll
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBServer\bin\Debug\DBLib.pdb
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBServer\obj\Debug\DBServer.csproj.AssemblyReference.cache
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBServer\obj\Debug\DBServer.csproj.CoreCompileInputs.cache
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBServer\obj\Debug\DBServer.csproj.Up2Date
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBServer\obj\Debug\DBServer.exe
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBServer\obj\Debug\DBServer.pdb
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBServer\obj\Debug\DBServer.exe.config

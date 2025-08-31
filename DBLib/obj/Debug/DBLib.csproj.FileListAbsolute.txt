@@ -1,0 +1,6 @@
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBLib\bin\Debug\DBLib.dll
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBLib\bin\Debug\DBLib.pdb
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBLib\obj\Debug\DBLib.csproj.AssemblyReference.cache
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBLib\obj\Debug\DBLib.csproj.CoreCompileInputs.cache
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBLib\obj\Debug\DBLib.dll
+C:\Users\Home\Documents\Curtin\DS\worksheet 4&5\DBLib\obj\Debug\DBLib.pdb
